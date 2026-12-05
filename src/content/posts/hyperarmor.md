@@ -7,6 +7,7 @@ date: 2026-12-05
 category: AddOn
 tags:
   - AddOn
+cover: /images/HyperArmor.png
 draft: false
 ---
 # HyperArmor
