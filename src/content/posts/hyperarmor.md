@@ -11,7 +11,7 @@ draft: false
 ---
 # HyperArmor
 
-¿Por qué impulsarlo?
+# ¿Por qué impulsarlo?
 
 ✅ Evita interrupciones críticas y pérdidas operativas.
 
