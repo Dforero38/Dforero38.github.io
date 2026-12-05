@@ -11,7 +11,7 @@ draft: false
 ---
 # HyperArmor
 
-# ¿Por qué impulsarlo?
+## ¿Por qué impulsarlo?
 
 ✅ Evita interrupciones críticas y pérdidas operativas.
 
@@ -21,11 +21,9 @@ draft: false
 
 Diferenciales clave:
 
-•⁠  ⁠Parcheo virtual: Mitiga vulnerabilidades (CVE) en tiempo real, sin reiniciar hosts ni ventanas de mantenimiento.
-
-•⁠  ⁠MFA en el hipervisor: Autenticación multifactor en SSH de ESXi, incluso si las credenciales root se ven comprometidas.
-
-•⁠  ⁠Defensa activa: Bloquea ejecutables no autorizados y cambios críticos no permitidos.
+- Parcheo virtual: Mitiga vulnerabilidades (CVE) en tiempo real, sin reiniciar hosts ni ventanas de mantenimiento.
+- ⁠MFA en el hipervisor: Autenticación multifactor en SSH de ESXi, incluso si las credenciales root se ven comprometidas.
+- ⁠Defensa activa: Bloquea ejecutables no autorizados y cambios críticos no permitidos.
 
 > [https://www.vmware.com/docs/vmw-hyperarmor-solution-brief](https://www.vmware.com/docs/vmw-hyperarmor-solution-brief)
 >
