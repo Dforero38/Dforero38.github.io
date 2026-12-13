@@ -3,13 +3,13 @@ import Base from '../layouts/Base.astro';
 import { SITE } from '../config';
 ---
 <Base title="Sobre mí" description={`Quién escribe en ${SITE.title}.`}>
-  <header class="post-head narrow">
+  <header class="post-head"><div class="narrow">
     <span class="eyebrow">Sobre mí</span>
     <h1>Hola, soy {SITE.author}</h1>
-    <p class="subtitle">
+    <p class="lede">
       Arquitectura de Soluciones & Preventa TI | Especialista en Gerencia de Proyectos TI (U. Javeriana) | VMware vExpert
     </p>
-  </header>
+  </div></header>
 
   <div class="narrow prose">
     <p>

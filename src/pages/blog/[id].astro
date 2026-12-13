@@ -9,7 +9,7 @@ export async function getStaticPaths() {
 
 const { post } = Astro.props;
 const { Content, headings } = await render(post);
-const toc = headings.filter((h) => h.depth === 2);
+const toc = headings.filter((h) => h.depth <= 2);
 const { title, description, date, category, tags, cover } = post.data;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 const coverSrc = cover && cover.startsWith('/') ? `${base}${cover}` : cover;
